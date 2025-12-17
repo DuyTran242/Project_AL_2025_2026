@@ -1,0 +1,10 @@
+tensorflow>=2.12
+opencv-python
+scikit-learn
+numpy
+pandas
+matplotlib
+Pillow
+streamlit
+tkinterweb
+jiwer
